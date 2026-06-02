@@ -95,25 +95,4 @@ Visuals:
 ### 7. 3D Storytelling Page
 Use screenshots or video from the included 3D animated web dashboard.
 
-## How to Run the 3D Animated Dashboard
-1. Open the folder `04_3d_animated_dashboard`.
-2. Double-click `index.html`.
-3. The dashboard will open in your browser.
-4. Record a short screen video for LinkedIn.
-5. Upload the complete project to GitHub.
-
-## GitHub Repository Name Suggestion
-rcb-ipl-3d-animated-analytics-dashboard
-
-## Best LinkedIn Post Strategy
-Upload:
-- 1 dashboard screenshot
-- 1 short video showing animation
-- GitHub project link
-- Skills used
-- 3-5 insights
-
-## Resume Project Line
-RCB IPL 3D Animated Analytics Dashboard | SQL, Power BI, DAX, HTML, CSS, JavaScript
-
-Built an end-to-end sports analytics dashboard analyzing RCB's IPL performance using SQL and Power BI, with a 3D animated web dashboard for interactive storytelling and advanced portfolio presentation.
+ 
