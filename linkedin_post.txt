@@ -1,0 +1,30 @@
+🚀 New Data Analytics Portfolio Project!
+
+🏏 Project: RCB IPL 3D Animated Analytics Dashboard
+
+I created an advanced sports analytics dashboard to analyze Royal Challengers Bengaluru / Bangalore IPL performance using SQL, Power BI, DAX, and 3D animated web storytelling.
+
+🔧 Tools Used:
+✅ SQL
+✅ Power BI
+✅ DAX
+✅ Excel / Power Query
+✅ HTML, CSS, JavaScript
+✅ GitHub
+
+📊 Dashboard Highlights:
+• 3D animated pie/donut chart for win-loss analysis
+• Season-wise animated performance bars
+• KPI cards for matches, wins, losses, win percentage and runs
+• Opponent-wise performance analysis
+• Batting and bowling insights
+• Venue performance analysis
+• Interactive and recruiter-friendly dashboard design
+
+💡 What I Learned:
+This project helped me improve my data cleaning, SQL querying, DAX measures, dashboard design, storytelling, and frontend visualization skills.
+
+GitHub Project Link: Add your GitHub link here
+Dashboard Video: Add your LinkedIn video/screenshot here
+
+#PowerBI #DataAnalytics #SQL #BusinessIntelligence #Dashboard #SportsAnalytics #IPL #RCB #DataAnalyst #OpenToWork

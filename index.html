@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RCB IPL 3D Animated Analytics Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <main class="dashboard">
+    <section class="hero glass">
+      <div>
+        <p class="eyebrow">RCB IPL Analytics Project</p>
+        <h1>3D Animated Performance Dashboard</h1>
+        <p class="subtitle">SQL + Power BI + DAX + 3D Web Storytelling</p>
+      </div>
+
+      <div class="ball-scene">
+        <div class="cricket-ball">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="kpis">
+      <article class="kpi glass">
+        <p>Total Matches</p>
+        <h2 id="matchesCounter">0</h2>
+        <span>2008–2025 sample</span>
+      </article>
+      <article class="kpi glass">
+        <p>Total Wins</p>
+        <h2 id="winsCounter">0</h2>
+        <span>RCB wins</span>
+      </article>
+      <article class="kpi glass">
+        <p>Win Percentage</p>
+        <h2 id="winPctCounter">0%</h2>
+        <span>Overall performance</span>
+      </article>
+      <article class="kpi glass">
+        <p>Runs Scored</p>
+        <h2 id="runsCounter">0</h2>
+        <span>Total batting impact</span>
+      </article>
+    </section>
+
+    <section class="main-grid">
+      <article class="chart-card glass">
+        <div class="card-header">
+          <div>
+            <p class="eyebrow">3D Moving Pie</p>
+            <h2>Win vs Loss Distribution</h2>
+          </div>
+          <span class="badge">Animated</span>
+        </div>
+
+        <div class="donut-wrap">
+          <div class="donut-3d" id="donut3d">
+            <div class="donut-hole">
+              <h3 id="donutValue">0%</h3>
+              <p>Win Rate</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="legend">
+          <span><i class="legend-win"></i> Wins</span>
+          <span><i class="legend-loss"></i> Losses</span>
+        </div>
+      </article>
+
+      <article class="chart-card glass">
+        <div class="card-header">
+          <div>
+            <p class="eyebrow">3D Season Bars</p>
+            <h2>Season-wise Win Percentage</h2>
+          </div>
+          <span class="badge">Moving</span>
+        </div>
+
+        <div class="bar-stage" id="barStage"></div>
+      </article>
+
+      <article class="chart-card glass wide">
+        <div class="card-header">
+          <div>
+            <p class="eyebrow">Animated Timeline</p>
+            <h2>RCB Performance Story</h2>
+          </div>
+          <span class="badge">Portfolio Ready</span>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <strong>Data Cleaning</strong>
+            <p>Standardized RCB team names and prepared season-level metrics.</p>
+          </div>
+          <div class="timeline-item">
+            <strong>SQL Analysis</strong>
+            <p>Calculated wins, losses, opponent records, batting and bowling leaders.</p>
+          </div>
+          <div class="timeline-item">
+            <strong>Power BI Dashboard</strong>
+            <p>Designed KPI cards, filters, drill-through pages and trend visuals.</p>
+          </div>
+          <div class="timeline-item">
+            <strong>3D Storytelling</strong>
+            <p>Created animated web visuals to make the LinkedIn project stand out.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="chart-card glass">
+        <div class="card-header">
+          <div>
+            <p class="eyebrow">Opponent Analysis</p>
+            <h2>Best Matchups</h2>
+          </div>
+        </div>
+
+        <div class="opponents">
+          <div><span>vs CSK</span><b>Competitive Rivalry</b></div>
+          <div><span>vs MI</span><b>High Pressure Games</b></div>
+          <div><span>vs KKR</span><b>Strong Fan Interest</b></div>
+          <div><span>vs SRH</span><b>Key Playoff Impact</b></div>
+        </div>
+      </article>
+
+      <article class="chart-card glass">
+        <div class="card-header">
+          <div>
+            <p class="eyebrow">Data Analyst Skills</p>
+            <h2>Project Skill Stack</h2>
+          </div>
+        </div>
+
+        <div class="skill-cloud">
+          <span>SQL</span>
+          <span>Power BI</span>
+          <span>DAX</span>
+          <span>Excel</span>
+          <span>Power Query</span>
+          <span>JavaScript</span>
+          <span>Dashboard Design</span>
+          <span>Storytelling</span>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
